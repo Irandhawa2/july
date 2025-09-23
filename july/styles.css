@@ -1,0 +1,68 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rosybrown;
+    color: rgb(47, 7, 41);
+}
+
+
+.calendar {
+    display: flex;
+    flex-wrap: wrap; 
+    width: 100%;
+    max-width: 1300px;
+    border: 2px solid rgb(225, 18, 108);
+}
+
+.weekday {
+    flex: 0 0 calc(100% / 7);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    text-align: center;
+    font-size: 70px;
+    border: 2px solid rgb(225, 18, 108);
+    background-color: rgb(225, 18, 108);
+    color: white;
+    height: 70px;
+    line-height: 70px;
+    box-sizing: border-box;
+}
+
+.num-day {
+    flex: 0 0 calc(100% / 7);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 35px;
+    border: 1px solid rgb(225, 18, 108);
+    text-align: center;
+    font-weight: bold;
+    height: 70px;
+    line-height: 70px;
+    box-sizing: border-box;
+}
+
+.weekday, .num-day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-image {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.header-image img {
+    width: 100%;
+    height: 200px;
+    display: block;
+    margin: 0;
+}
